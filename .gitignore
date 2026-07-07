@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment files and secrets
+.env
+.env.local
+.env.*
+!.env.example
+!.env.sample
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build output and caches
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+tmp/
+temp/
+*.tsbuildinfo
+
+# Local databases and credentials
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
